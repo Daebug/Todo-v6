@@ -5,6 +5,7 @@ A modern, responsive task management application built with React and Vite. Work
 ## Features
 
 ### Core Functionality
+
 - **Task Management**: Create, edit, delete, and toggle task completion
 - **Project Organization**: Categorize tasks into projects (Inbox, Work, Personal, Shopping, Health)
 - **Priority Levels**: Set task priorities (Low, Medium, High)
@@ -14,12 +15,14 @@ A modern, responsive task management application built with React and Vite. Work
 - **Filtering**: Filter tasks by status (All, Today, Upcoming, Completed)
 
 ### User Experience
+
 - **Dark/Light Theme**: Toggle between light and dark themes
 - **Mobile Responsive**: Optimized for mobile devices with responsive design
 - **Persistent Storage**: Tasks and preferences saved to localStorage
 - **Real-time Updates**: Instant UI updates using React Context
 
 ### Technical Features
+
 - **State Management**: Uses React Context API with useReducer for task state
 - **Theme System**: Dedicated theme context with localStorage persistence
 - **Component Architecture**: Modular component structure with separation of concerns
@@ -59,23 +62,27 @@ src/
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js (version 16 or higher)
 - npm or yarn package manager
 
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone <repository-url>
 cd WorkFlow
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -92,6 +99,7 @@ npm run dev
 ## Usage
 
 ### Managing Tasks
+
 1. Click the "Add Task" button to create a new task
 2. Fill in the task details including title, project, priority, due date, and notes
 3. Use the sidebar to switch between projects and filters
@@ -99,16 +107,19 @@ npm run dev
 5. Use the search bar to find specific tasks
 
 ### Theme Switching
+
 - Use the theme toggle button in the sidebar to switch between light and dark modes
 - Your theme preference is automatically saved
 
 ### Mobile Usage
+
 - On mobile devices, use the hamburger menu to access the sidebar
 - All features are available and optimized for touch interaction
 
 ## Data Persistence
 
 The application uses localStorage to persist:
+
 - All task data
 - Current project and filter selections
 - Theme preferences
@@ -127,25 +138,15 @@ Data is automatically saved whenever changes are made and restored when the appl
 ## Development
 
 ### Code Structure
+
 - **Context Pattern**: Uses React Context API for state management
 - **Component Composition**: Modular components with clear responsibilities
 - **Hooks**: Custom hooks for context consumption (`useTasks`, `useTheme`)
 - **Reducer Pattern**: Uses useReducer for complex task state management
 
 ### Styling
+
 - CSS custom properties for theming
 - Mobile-first responsive design
 - Component-scoped CSS files
 - BEM-like naming conventions
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License.
