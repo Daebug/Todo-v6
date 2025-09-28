@@ -1,0 +1,203 @@
+.task-detail-modal {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.modal-title {
+  display: flex;
+  align-items: center;
+}
+
+.priority-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.priority-dot.low {
+  background-color: var(--priority-low);
+}
+
+.priority-dot.medium {
+  background-color: var(--priority-medium);
+}
+
+.priority-dot.high {
+  background-color: var(--priority-high);
+}
+
+.task-detail-content {
+  padding: 24px;
+}
+
+.task-header {
+  margin-bottom: 24px;
+}
+
+.task-title-wrapper {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.task-checkbox-large {
+  margin-right: 12px;
+  position: relative;
+}
+
+.task-checkbox-large input {
+  width: 24px;
+  height: 24px;
+  opacity: 0;
+  position: absolute;
+  cursor: pointer;
+}
+
+.task-checkbox-large label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  cursor: pointer;
+  color: transparent;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.task-checkbox-large input:checked + label {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+.task-title-large {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0;
+  flex: 1;
+}
+
+.task-title-large.completed {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.priority-badge.low {
+  background-color: rgba(var(--priority-low-rgb, 16, 185, 129), 0.1);
+  color: var(--priority-low);
+}
+
+.priority-badge.medium {
+  background-color: rgba(var(--priority-medium-rgb, 245, 158, 11), 0.1);
+  color: var(--priority-medium);
+}
+
+.priority-badge.high {
+  background-color: rgba(var(--priority-high-rgb, 239, 68, 68), 0.1);
+  color: var(--priority-high);
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: var(--hover-bg);
+  border-radius: 8px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.meta-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.task-notes {
+  margin-top: 24px;
+}
+
+.task-notes h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+.task-notes p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.task-detail-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.task-detail-actions button {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.task-detail-actions button svg {
+  margin-right: 8px;
+}
+
+.edit-btn {
+  background-color: var(--hover-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.edit-btn:hover {
+  background-color: var(--border-color);
+}
+
+.delete-btn {
+  background-color: rgba(var(--danger-color-rgb, 239, 68, 68), 0.1);
+  color: var(--danger-color);
+  border: 1px solid transparent;
+}
+
+.delete-btn:hover {
+  background-color: rgba(var(--danger-color-rgb, 239, 68, 68), 0.2);
+}

@@ -1,0 +1,126 @@
+.task-item {
+  display: flex;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--box-shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.task-item.completed {
+  opacity: 0.7;
+}
+
+.task-checkbox-container {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 4px;
+  margin-right: 12px;
+}
+
+.task-checkbox {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.task-checkbox:checked {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.task-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 6px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.task-content {
+  flex: 1;
+  cursor: pointer;
+}
+
+.task-title-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.priority-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.priority-indicator.low {
+  background-color: var(--priority-low);
+}
+
+.priority-indicator.medium {
+  background-color: var(--priority-medium);
+}
+
+.priority-indicator.high {
+  background-color: var(--priority-high);
+}
+
+.task-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.task-details {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.task-project {
+  background-color: rgba(var(--primary-color-rgb, 79, 70, 229), 0.1);
+  color: var(--primary-color);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.task-date {
+  padding: 2px 8px;
+  border-radius: 12px;
+  background-color: var(--hover-bg);
+}
+
+.task-date.today {
+  background-color: rgba(var(--info-color-rgb, 59, 130, 246), 0.1);
+  color: var(--info-color);
+}
+
+.task-date.overdue {
+  background-color: rgba(var(--danger-color-rgb, 239, 68, 68), 0.1);
+  color: var(--danger-color);
+}

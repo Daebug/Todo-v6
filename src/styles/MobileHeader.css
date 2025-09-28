@@ -1,0 +1,56 @@
+.mobile-header {
+  display: none;
+  padding: 16px;
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  color: var(--text-color);
+  padding: 4px;
+  border-radius: 4px;
+  margin-right: 16px;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  background-color: var(--hover-bg);
+}
+
+.mobile-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-color);
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .mobile-header {
+    display: flex;
+  }
+}
+
+/* Add CSS Variables with RGB values for opacity */
+:root {
+  --primary-color-rgb: 79, 70, 229;
+  --priority-low-rgb: 16, 185, 129;
+  --priority-medium-rgb: 245, 158, 11;
+  --priority-high-rgb: 239, 68, 68;
+  --info-color-rgb: 59, 130, 246;
+  --danger-color-rgb: 239, 68, 68;
+}
+
+[data-theme="dark"] {
+  --primary-color-rgb: 99, 102, 241;
+  --priority-low-rgb: 5, 150, 105;
+  --priority-medium-rgb: 217, 119, 6;
+  --priority-high-rgb: 220, 38, 38;
+  --info-color-rgb: 37, 99, 235;
+  --danger-color-rgb: 220, 38, 38;
+}
